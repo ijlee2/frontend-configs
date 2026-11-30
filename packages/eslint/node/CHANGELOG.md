@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/eslint-config-node
 
+## 4.10.1
+
+### Patch Changes
+
+- [#136](https://github.com/ijlee2/frontend-configs/pull/136) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.10.0
 
 ### Minor Changes

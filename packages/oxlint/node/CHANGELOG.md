@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/oxlint-node
 
+## 0.6.0
+
+### Minor Changes
+
+- [#136](https://github.com/ijlee2/frontend-configs/pull/136) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 0.5.0
 
 ### Minor Changes
