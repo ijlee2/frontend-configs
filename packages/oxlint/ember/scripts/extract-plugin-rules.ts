@@ -74,7 +74,9 @@ const rules = {
     },
     typescript: {
       // eslint-disable-next-line @typescript-eslint/no-unsafe-argument, @typescript-eslint/no-unsafe-member-access
-      ...extractRules(eslintPluginEmber.configs.gts),
+      ...extractRules(eslintPluginEmber.configs.gts, {
+        rulesToRemove: ['no-dupe-args', 'no-new-symbol'],
+      }),
     },
   },
 
