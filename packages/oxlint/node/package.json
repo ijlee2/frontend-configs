@@ -38,19 +38,19 @@
     "@ijlee2-frontend-configs/eslint-config-node": "workspace:*",
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "@ijlee2-frontend-configs/typescript": "workspace:*",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "concurrently": "^10.0.7",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-import-x": "^4.18.1",
-    "eslint-plugin-n": "^18.5.0",
-    "oxlint": "^1.93.0",
+    "eslint-plugin-n": "^18.6.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   },
   "peerDependencies": {
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007"
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009"
   },
   "peerDependenciesMeta": {
     "oxlint": {

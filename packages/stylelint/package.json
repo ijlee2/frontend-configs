@@ -18,15 +18,15 @@
     "lint:fix": "prettier \"**/*.mjs\" --cache --write"
   },
   "dependencies": {
-    "stylelint-config-standard": "^41.0.0",
-    "stylelint-order": "^8.1.3"
+    "stylelint-config-standard": "^41.1.0",
+    "stylelint-order": "^9.0.0"
   },
   "devDependencies": {
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "prettier": "^3.10.1"
   },
   "peerDependencies": {
-    "stylelint": "^18.0.0"
+    "stylelint": "^18.1.0"
   },
   "peerDependenciesMeta": {
     "stylelint": {
