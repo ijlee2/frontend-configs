@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/oxlint-ember
 
+## 0.7.0
+
+### Minor Changes
+
+- [#137](https://github.com/ijlee2/frontend-configs/pull/137) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 0.6.0
 
 ### Minor Changes

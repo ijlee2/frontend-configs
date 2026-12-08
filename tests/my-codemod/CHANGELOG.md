@@ -1,5 +1,11 @@
 # my-codemod
 
+## 1.4.8
+
+### Patch Changes
+
+- [#137](https://github.com/ijlee2/frontend-configs/pull/137) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 1.4.7
 
 ### Patch Changes

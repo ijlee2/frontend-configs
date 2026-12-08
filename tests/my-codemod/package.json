@@ -1,6 +1,6 @@
 {
   "name": "my-codemod",
-  "version": "1.4.7",
+  "version": "1.4.8",
   "private": true,
   "description": "A Node project for testing @ijlee2-frontend-configs",
   "keywords": [

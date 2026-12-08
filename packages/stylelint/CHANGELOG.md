@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/stylelint
 
+## 4.1.1
+
+### Patch Changes
+
+- [#137](https://github.com/ijlee2/frontend-configs/pull/137) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.1.0
 
 ### Minor Changes
