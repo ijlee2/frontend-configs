@@ -46,7 +46,7 @@
     "@glint/ember-tsc": "^1.14.5",
     "@glint/template": "^1.11.2",
     "@ijlee2-frontend-configs/ember-template-lint": "workspace:*",
-    "@ijlee2-frontend-configs/eslint-config-ember": "workspace:*",
+    "@ijlee2-frontend-configs/eslint-ember": "workspace:*",
     "@ijlee2-frontend-configs/oxlint-ember": "workspace:*",
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "@ijlee2-frontend-configs/stylelint": "workspace:*",

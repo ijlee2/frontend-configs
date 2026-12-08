@@ -1,4 +1,4 @@
-# @ijlee2-frontend-configs/eslint-config-ember
+# @ijlee2-frontend-configs/eslint-ember
 
 The package provides a configuration for [`eslint`](https://eslint.org/docs/latest/rules/) (Ember projects).
 
@@ -11,11 +11,11 @@ The package provides a configuration for [`eslint`](https://eslint.org/docs/late
 
 > [!TIP]
 > 
-> If you have `@ijlee2-frontend-configs/eslint-config-ember` version `3.5.0` or higher, `eslint` can lint the templates in `*.{gjs,gts}`. You can uninstall `ember-template-lint` and `@ijlee2-frontend-configs/ember-template-lint`, then remove `lint:hbs` and `lint:hbs:fix` scripts.
+> If you have `@ijlee2-frontend-configs/eslint-ember` version `3.5.0` or higher, `eslint` can lint the templates in `*.{gjs,gts}`. You can uninstall `ember-template-lint` and `@ijlee2-frontend-configs/ember-template-lint`, then remove `lint:hbs` and `lint:hbs:fix` scripts.
 
 Install these packages as development dependencies:
 
-- `@ijlee2-frontend-configs/eslint-config-ember`
+- `@ijlee2-frontend-configs/eslint-ember`
 - `eslint`
 - `typescript` (optional)
 
@@ -23,21 +23,21 @@ Afterwards, create the file `eslint.config.{mjs,mts}`.
 
 ```js
 // For a v1 app (classic, or Embroider + Webpack)
-export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v1-app';
+export { default } from '@ijlee2-frontend-configs/eslint-ember/v1-app';
 
 // For a v2 app (Embroider + Vite)
-export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v2-app';
+export { default } from '@ijlee2-frontend-configs/eslint-ember/v2-app';
 
 // For a v1 addon
-export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v1-addon';
+export { default } from '@ijlee2-frontend-configs/eslint-ember/v1-addon';
 
 // For a v2 addon
-export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v2-addon';
+export { default } from '@ijlee2-frontend-configs/eslint-ember/v2-addon';
 ```
 
 > [!IMPORTANT]
 >
-> In TypeScript projects, using `@ijlee2-frontend-configs/eslint-config-ember` with `@ijlee2-frontend-configs/typescript` causes `eslint-plugin-import-x` to error.
+> In TypeScript projects, using `@ijlee2-frontend-configs/eslint-ember` with `@ijlee2-frontend-configs/typescript` may cause the following error:
 >
 >    ```sh
 >    Resolve error: File '@tsconfig/strictest/tsconfig' not found.
@@ -46,7 +46,7 @@ export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v2-addon';
 >      ...
 >    ```
 >
-> As a temporary fix, please install `@tsconfig/*` packages instead of `@ijlee2-frontend-configs/typescript`.
+> If this happens, please use `publicHoistPattern` or a similar option to install `@tsconfig/*` packages.
 
 
 ### Customization
@@ -54,7 +54,7 @@ export { default } from '@ijlee2-frontend-configs/eslint-config-ember/v2-addon';
 Import the configuration, then export the modified object. See [`eslint` documentation](https://eslint.org/docs/latest/use/configure/configuration-files#configuration-objects) for more information.
 
 ```js
-import baseConfiguration from '@ijlee2-frontend-configs/eslint-config-ember/v2-app';
+import baseConfiguration from '@ijlee2-frontend-configs/eslint-ember/v2-app';
 
 export default [
   ...baseConfiguration,

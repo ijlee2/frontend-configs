@@ -1,5 +1,5 @@
 {
-  "name": "@ijlee2-frontend-configs/eslint-config-ember",
+  "name": "@ijlee2-frontend-configs/eslint-ember",
   "version": "4.10.2",
   "description": "Configuration for eslint (Ember)",
   "repository": {
@@ -46,7 +46,7 @@
     "typescript-eslint": "^8.75.0"
   },
   "devDependencies": {
-    "@ijlee2-frontend-configs/eslint-config-node": "workspace:*",
+    "@ijlee2-frontend-configs/eslint-node": "workspace:*",
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "@ijlee2-frontend-configs/typescript": "workspace:*",
     "@types/node": "^22.20.7",

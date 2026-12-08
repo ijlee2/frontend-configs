@@ -1,4 +1,4 @@
-# @ijlee2-frontend-configs/eslint-config-ember
+# @ijlee2-frontend-configs/eslint-ember
 
 ## 4.10.2
 

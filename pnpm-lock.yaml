@@ -299,7 +299,7 @@ importers:
         specifier: ^8.75.0
         version: 8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
     devDependencies:
-      '@ijlee2-frontend-configs/eslint-config-node':
+      '@ijlee2-frontend-configs/eslint-node':
         specifier: workspace:*
         version: link:../node
       '@ijlee2-frontend-configs/prettier':
@@ -400,7 +400,7 @@ importers:
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))
-      '@ijlee2-frontend-configs/eslint-config-node':
+      '@ijlee2-frontend-configs/eslint-node':
         specifier: workspace:*
         version: link:../../eslint/node
       '@ijlee2-frontend-configs/prettier':
@@ -449,7 +449,7 @@ importers:
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))
-      '@ijlee2-frontend-configs/eslint-config-node':
+      '@ijlee2-frontend-configs/eslint-node':
         specifier: workspace:*
         version: link:../../eslint/node
       '@ijlee2-frontend-configs/prettier':
@@ -552,7 +552,7 @@ importers:
       '@codemod-utils/tests':
         specifier: ^3.5.2
         version: 3.5.2
-      '@ijlee2-frontend-configs/eslint-config-node':
+      '@ijlee2-frontend-configs/eslint-node':
         specifier: workspace:*
         version: link:../../packages/eslint/node
       '@ijlee2-frontend-configs/oxlint-node':
@@ -631,7 +631,7 @@ importers:
       '@ijlee2-frontend-configs/ember-template-lint':
         specifier: workspace:*
         version: link:../../packages/ember-template-lint
-      '@ijlee2-frontend-configs/eslint-config-ember':
+      '@ijlee2-frontend-configs/eslint-ember':
         specifier: workspace:*
         version: link:../../packages/eslint/ember
       '@ijlee2-frontend-configs/oxlint-ember':
@@ -778,7 +778,7 @@ importers:
       '@ijlee2-frontend-configs/ember-template-lint':
         specifier: workspace:*
         version: link:../../packages/ember-template-lint
-      '@ijlee2-frontend-configs/eslint-config-ember':
+      '@ijlee2-frontend-configs/eslint-ember':
         specifier: workspace:*
         version: link:../../packages/eslint/ember
       '@ijlee2-frontend-configs/oxlint-ember':
@@ -947,7 +947,7 @@ importers:
       '@glint/template':
         specifier: ^1.11.2
         version: 1.11.2
-      '@ijlee2-frontend-configs/eslint-config-ember':
+      '@ijlee2-frontend-configs/eslint-ember':
         specifier: workspace:*
         version: link:../../packages/eslint/ember
       '@ijlee2-frontend-configs/oxlint-ember':
@@ -1055,7 +1055,7 @@ importers:
       '@glint/template':
         specifier: ^1.11.2
         version: 1.11.2
-      '@ijlee2-frontend-configs/eslint-config-ember':
+      '@ijlee2-frontend-configs/eslint-ember':
         specifier: workspace:*
         version: link:../../packages/eslint/ember
       '@ijlee2-frontend-configs/oxlint-ember':
