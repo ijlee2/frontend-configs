@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@codemod-utils/tests": "^3.5.2",
-    "@ijlee2-frontend-configs/eslint-config-node": "workspace:*",
+    "@ijlee2-frontend-configs/eslint-node": "workspace:*",
     "@ijlee2-frontend-configs/oxlint-node": "workspace:*",
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "@ijlee2-frontend-configs/typescript": "workspace:*",

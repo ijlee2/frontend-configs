@@ -1,5 +1,5 @@
 {
-  "name": "@ijlee2-frontend-configs/eslint-config-node",
+  "name": "@ijlee2-frontend-configs/eslint-node",
   "version": "4.10.2",
   "description": "Configuration for eslint (Node)",
   "repository": {

@@ -1,4 +1,4 @@
-# @ijlee2-frontend-configs/eslint-config-node
+# @ijlee2-frontend-configs/eslint-node
 
 The package provides a configuration for [`eslint`](https://eslint.org/docs/latest/rules/) (Node projects).
 
@@ -11,7 +11,7 @@ The package provides a configuration for [`eslint`](https://eslint.org/docs/late
 
 Install these packages as development dependencies:
 
-- `@ijlee2-frontend-configs/eslint-config-node`
+- `@ijlee2-frontend-configs/eslint-node`
 - `eslint`
 - `typescript` (optional)
 
@@ -19,15 +19,15 @@ Afterwards, create the file `eslint.config.{mjs,mts}`.
 
 ```js
 // For a JavaScript project
-export { default } from '@ijlee2-frontend-configs/eslint-config-node/javascript';
+export { default } from '@ijlee2-frontend-configs/eslint-node/javascript';
 
 // For a TypeScript project
-export { default } from '@ijlee2-frontend-configs/eslint-config-node/typescript';
+export { default } from '@ijlee2-frontend-configs/eslint-node/typescript';
 ```
 
 > [!IMPORTANT]
 >
-> In TypeScript projects, using `@ijlee2-frontend-configs/eslint-config-ember` with `@ijlee2-frontend-configs/typescript` causes `eslint-plugin-import-x` to error.
+> In TypeScript projects, using `@ijlee2-frontend-configs/eslint-node` with `@ijlee2-frontend-configs/typescript` may cause the following error:
 >
 >    ```sh
 >    Resolve error: File '@tsconfig/strictest/tsconfig' not found.
@@ -36,7 +36,7 @@ export { default } from '@ijlee2-frontend-configs/eslint-config-node/typescript'
 >      ...
 >    ```
 >
-> As a temporary fix, please install `@tsconfig/*` packages instead of `@ijlee2-frontend-configs/typescript`.
+> If this happens, please use `publicHoistPattern` or a similar option to install `@tsconfig/*` packages.
 
 
 ### Customization
@@ -44,7 +44,7 @@ export { default } from '@ijlee2-frontend-configs/eslint-config-node/typescript'
 Import the configuration, then export the modified object. See [`eslint` documentation](https://eslint.org/docs/latest/use/configure/configuration-files#configuration-objects) for more information.
 
 ```js
-import baseConfiguration from '@ijlee2-frontend-configs/eslint-config-node/typescript';
+import baseConfiguration from '@ijlee2-frontend-configs/eslint-node/typescript';
 
 export default [
   ...baseConfiguration,

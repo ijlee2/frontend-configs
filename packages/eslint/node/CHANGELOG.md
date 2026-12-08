@@ -1,4 +1,4 @@
-# @ijlee2-frontend-configs/eslint-config-node
+# @ijlee2-frontend-configs/eslint-node
 
 ## 4.10.2
 
