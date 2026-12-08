@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/eslint-node
 
+## 4.11.1
+
+### Patch Changes
+
+- [#139](https://github.com/ijlee2/frontend-configs/pull/139) Set up OIDC ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.11.0
 
 ### Minor Changes
