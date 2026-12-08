@@ -22,10 +22,10 @@
     "prettier-plugin-ember-template-tag": "^2.1.8"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "peerDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "peerDependenciesMeta": {
     "prettier": {
