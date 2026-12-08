@@ -1,5 +1,5 @@
 {
-  "name": "@ijlee2-frontend-configs/eslint-config-ember",
+  "name": "@ijlee2-frontend-configs/eslint-ember",
   "version": "4.10.2",
   "description": "Configuration for eslint (Ember)",
   "repository": {

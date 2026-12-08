@@ -11,7 +11,7 @@ The package provides a configuration for [`ember-template-lint`](https://github.
 
 > [!TIP]
 > 
-> If you have `@ijlee2-frontend-configs/eslint-config-ember` version `3.5.0` or higher, `eslint` can lint the templates in `*.{gjs,gts}`. You can uninstall `ember-template-lint` and `@ijlee2-frontend-configs/ember-template-lint`, then remove `lint:hbs` and `lint:hbs:fix` scripts.
+> With `@ijlee2-frontend-configs/eslint-ember`, you can use `eslint` to lint templates in `*.{gjs,gts}`. If you don't have any `*.hbs` files, you can uninstall `ember-template-lint` and `@ijlee2-frontend-configs/ember-template-lint`, then remove `lint:hbs` and `lint:hbs:fix` scripts.
 
 Install these packages as development dependencies:
 
