@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/ember-template-lint
 
+## 3.0.4
+
+### Patch Changes
+
+- [#138](https://github.com/ijlee2/frontend-configs/pull/138) Updated README ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.0.3
 
 ### Patch Changes

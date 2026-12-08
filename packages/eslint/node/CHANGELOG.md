@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/eslint-node
 
+## 4.11.0
+
+### Minor Changes
+
+- [#138](https://github.com/ijlee2/frontend-configs/pull/138) Renamed package to @ijlee2-frontend-configs/eslint-node ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.10.2
 
 ### Patch Changes
