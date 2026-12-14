@@ -22,7 +22,7 @@
   "dependencies": {
     "@ember/app-tsconfig": "^2.1.0",
     "@ember/library-tsconfig": "^3.0.0",
-    "@tsconfig/node22": "^22.0.7",
+    "@tsconfig/node22": "^22.0.8",
     "@tsconfig/node24": "^24.0.6",
     "@tsconfig/strictest": "^2.0.9"
   },
