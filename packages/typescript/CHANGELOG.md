@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/typescript
 
+## 4.5.1
+
+### Patch Changes
+
+- [#140](https://github.com/ijlee2/frontend-configs/pull/140) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.5.0
 
 ### Minor Changes
