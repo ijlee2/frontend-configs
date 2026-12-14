@@ -36,19 +36,19 @@
     "test": "./build.sh --test && mt dist-for-testing --quiet"
   },
   "dependencies": {
-    "@codemod-utils/files": "^4.2.2",
-    "yargs": "^18.2.0"
+    "@codemod-utils/files": "^4.3.0",
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
-    "@codemod-utils/tests": "^3.5.2",
+    "@codemod-utils/tests": "^3.6.0",
     "@ijlee2-frontend-configs/eslint-node": "workspace:*",
     "@ijlee2-frontend-configs/oxlint-node": "workspace:*",
     "@ijlee2-frontend-configs/prettier": "workspace:*",
     "@ijlee2-frontend-configs/typescript": "workspace:*",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/yargs": "^17.0.35",
     "concurrently": "^10.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "prettier": "^3.10.2",

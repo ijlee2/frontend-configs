@@ -25,12 +25,12 @@
     "test": "pnpm --filter './tests/**' test"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.1.0",
+    "@changesets/cli": "^3.2.0",
     "@ijlee2-frontend-configs/changesets": "workspace:*",
     "sort-package-json": "^4.1.0",
-    "update-workspace-root-version": "^3.0.11"
+    "update-workspace-root-version": "^3.0.12"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "22.* || >= 24",
     "pnpm": ">= 12"
