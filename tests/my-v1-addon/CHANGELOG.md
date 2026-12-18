@@ -1,5 +1,11 @@
 # my-v1-addon
 
+## 1.5.10
+
+### Patch Changes
+
+- [#142](https://github.com/ijlee2/frontend-configs/pull/142) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 1.5.9
 
 ### Patch Changes

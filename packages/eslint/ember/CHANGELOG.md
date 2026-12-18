@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/eslint-ember
 
+## 4.11.3
+
+### Patch Changes
+
+- [#142](https://github.com/ijlee2/frontend-configs/pull/142) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.11.2
 
 ### Patch Changes

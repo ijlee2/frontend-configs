@@ -1,5 +1,11 @@
 # @ijlee2-frontend-configs/prettier
 
+## 3.6.0
+
+### Minor Changes
+
+- [#142](https://github.com/ijlee2/frontend-configs/pull/142) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.5.2
 
 ### Patch Changes
