@@ -41,15 +41,15 @@
     "@types/node": "^22.20.8",
     "concurrently": "^10.1.0",
     "eslint": "^10.17.0",
-    "eslint-plugin-import-x": "^4.20.1",
+    "eslint-plugin-import-x": "^4.20.3",
     "eslint-plugin-n": "^18.6.0",
-    "oxlint": "^1.97.0",
-    "prettier": "^3.10.2",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "peerDependencies": {
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009"
   },
   "peerDependenciesMeta": {
